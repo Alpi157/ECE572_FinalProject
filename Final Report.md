@@ -9,7 +9,7 @@ Date: August 24, 2025
 
 Link to video: https://youtu.be/XdCV_u0Ad34
 
-Link to Github: 
+Link to Github: https://github.com/Alpi157/ECE572_FinalProject
 
 # Abstract
 
@@ -549,3 +549,21 @@ Graph context features (endpoint degree, peer entropy, egonet density) to enrich
 Autoencoder-based gate (denoising AE) or hybrid score fusion as an alternative to IF.
 
 Repeated grouped evaluations (or bootstrap CIs) and limited hyperparameter sweeps to quantify variance and sensitivity.
+
+
+# References
+
+R. Rabih, H. Vahdat-Nejad, W. Mansoor, and J. H. Joloudari, “Highly accurate anomaly based intrusion detection through integration of the local outlier factor and convolutional neural network,” Scientific Reports, vol. 15, no. 1, Art. no. 21147, Jul. 2025.
+
+T. D. Nguyen, S. Marchal, M. Miettinen, H. Fereidooni, N. Asokan, and A. Sadeghi, “DÏoT: A federated self-learning anomaly detection system for IoT,” in Proc. 39th IEEE Int. Conf. on Distributed Computing Systems (ICDCS), pp. 756–767, 2019
+research.aalto.fi.
+
+M. Kiran, C. Wang, G. Papadimitriou, A. Mandal, and E. Deelman, “Detecting anomalous packets in network transfers: investigations using PCA, autoencoder and isolation forest in TCP,” Machine Learning, vol. 109, no. 5, pp. 1127–1143, 2020.
+
+N. Zohourian, R. Lu, and A. A. Ghorbani, “CICIoT2023: A real-time dataset and benchmark for large-scale attacks in IoT environment,” Sensors, vol. 23, no. 13, Art. no. 5941, 2023.
+
+M. A. Bouke and A. B. H. Abdullah, “An empirical assessment of ML models for 5G network intrusion detection: a data leakage-free approach,” e-Prime – Advances in Electrical Engineering, Electronics and Energy, vol. 8, p. 100590, 2024.
+
+**Acknowledgment**
+
+Portions of this project were assisted by the use of ChatGPT (OpenAI). ChatGPT was used for brainstorming, generating code snippets, and drafting parts of the written report. All outputs were reviewed, adapted, and verified before inclusion.
