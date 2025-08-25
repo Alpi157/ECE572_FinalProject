@@ -1,0 +1,10 @@
+{
+  "packet_ts_col": null,
+  "flow_start_col": null,
+  "flow_end_col": null,
+  "flow_dur_col": "flow_duration",
+  "flows_input_rows": 188629,
+  "flows_agg_rows": 127712,
+  "unique_flowids": 127690,
+  "with_time_bounds": 0
+}

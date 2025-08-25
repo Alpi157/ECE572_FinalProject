@@ -1,0 +1,74 @@
+{
+  "stage": "two_stage_end_to_end",
+  "seed": 1337,
+  "packet_gate": {
+    "threshold": -0.03344785485446178,
+    "fpr": 0.0325,
+    "fnr": 0.732
+  },
+  "final_binary": {
+    "fpr": 0.0,
+    "fnr": 0.9986666666666667,
+    "fp_reduction_abs": 975,
+    "fp_reduction_pct": 1.0
+  },
+  "micro": {
+    "precision": 0.9756422764227642,
+    "recall": 0.9756422764227642,
+    "f1": 0.9756422764227642
+  },
+  "macro": {
+    "precision": 0.3292735807126519,
+    "recall": 0.1674491392801252,
+    "f1": 0.16616939555534907
+  },
+  "per_class": {
+    "Benign": {
+      "precision": 0.9756414842759115,
+      "recall": 1.0,
+      "f1-score": 0.987670578939571,
+      "support": 30000.0
+    },
+    "Brute Force": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 184.0
+    },
+    "Cross-Site Scripting (XSS)": {
+      "precision": 1.0,
+      "recall": 0.004694835680751174,
+      "f1-score": 0.009345794392523364,
+      "support": 213.0
+    },
+    "DNS Spoofing": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 126.0
+    },
+    "DDoS-HTTP_Flood": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 15.0
+    },
+    "DoS-HTTP_Flood": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 212.0
+    }
+  },
+  "classes_eval": [
+    "Benign",
+    "Brute Force",
+    "Cross-Site Scripting (XSS)",
+    "DNS Spoofing",
+    "DDoS-HTTP_Flood",
+    "DoS-HTTP_Flood"
+  ],
+  "n_packets_test": 30750,
+  "n_flagged_packets": 1176,
+  "n_flagged_mapped": 1176
+}

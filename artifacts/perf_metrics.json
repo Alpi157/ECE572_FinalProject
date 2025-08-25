@@ -1,0 +1,16 @@
+{
+  "n_test_packets": 30750,
+  "stage_a_flagged": 1176,
+  "stage_a_time_s_median": 0.7401935119999052,
+  "stage_a_throughput_rows_per_s": 41543.19039749154,
+  "stage_b_all_flows_n": 127685,
+  "stage_b_all_time_s_median": 17.374783834000027,
+  "stage_b_all_throughput_rows_per_s": 7348.868407222326,
+  "stage_b_flagged_flows_n": 515,
+  "stage_b_flagged_time_s_median": 0.055325900000298134,
+  "stage_b_flagged_throughput_rows_per_s": 9308.479392060948,
+  "packet_gate_artifact_bytes": 2075959,
+  "flow_stageB_artifact_bytes": 10650290,
+  "packet_features": 81,
+  "flow_features": 82
+}

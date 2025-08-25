@@ -1,0 +1,199 @@
+{
+  "stage": "flow_stageB_supervised",
+  "seed": 1337,
+  "n_features": 82,
+  "train_size": 89398,
+  "val_size": 19157,
+  "test_size": 19157,
+  "classes": [
+    "Benign",
+    "Brute Force",
+    "Cross-Site Scripting (XSS)",
+    "DNS Spoofing",
+    "DDoS-HTTP_Flood",
+    "DoS-HTTP_Flood"
+  ],
+  "micro": {
+    "precision": 0.9894033512554158,
+    "recall": 0.9894033512554158,
+    "f1": 0.9894033512554158
+  },
+  "macro": {
+    "precision": 0.6691814679161272,
+    "recall": 0.6845449709990202,
+    "f1": 0.6719059469852166
+  },
+  "per_class": {
+    "Benign": {
+      "precision": 0.9967410787029494,
+      "recall": 0.9950116575394459,
+      "f1-score": 0.9958756173007001,
+      "support": 18443.0
+    },
+    "Brute Force": {
+      "precision": 0.18181818181818182,
+      "recall": 0.23529411764705882,
+      "f1-score": 0.20512820512820512,
+      "support": 17.0
+    },
+    "Cross-Site Scripting (XSS)": {
+      "precision": 0.543859649122807,
+      "recall": 0.7560975609756098,
+      "f1-score": 0.6326530612244898,
+      "support": 123.0
+    },
+    "DNS Spoofing": {
+      "precision": 0.46153846153846156,
+      "recall": 0.34615384615384615,
+      "f1-score": 0.3956043956043956,
+      "support": 52.0
+    },
+    "DDoS-HTTP_Flood": {
+      "precision": 0.9652777777777778,
+      "recall": 0.9586206896551724,
+      "f1-score": 0.9619377162629758,
+      "support": 435.0
+    },
+    "DoS-HTTP_Flood": {
+      "precision": 0.8658536585365854,
+      "recall": 0.8160919540229885,
+      "f1-score": 0.8402366863905325,
+      "support": 87.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      18351,
+      13,
+      64,
+      14,
+      0,
+      1
+    ],
+    [
+      4,
+      4,
+      6,
+      3,
+      0,
+      0
+    ],
+    [
+      25,
+      3,
+      93,
+      1,
+      1,
+      0
+    ],
+    [
+      26,
+      1,
+      6,
+      18,
+      1,
+      0
+    ],
+    [
+      3,
+      1,
+      2,
+      2,
+      417,
+      10
+    ],
+    [
+      2,
+      0,
+      0,
+      1,
+      13,
+      71
+    ]
+  ],
+  "feature_count": 82,
+  "feature_names": [
+    "src_port__mean",
+    "dst_port__mean",
+    "protocol__mean",
+    "flow_duration__sum",
+    "flow_duration__max",
+    "flow_duration__mean",
+    "total_fwd_packet__sum",
+    "total_bwd_packets__sum",
+    "total_length_of_fwd_packet__sum",
+    "total_length_of_bwd_packet__sum",
+    "fwd_packet_length_max__sum",
+    "fwd_packet_length_min__sum",
+    "fwd_packet_length_mean__sum",
+    "fwd_packet_length_std__sum",
+    "bwd_packet_length_max__sum",
+    "bwd_packet_length_min__sum",
+    "bwd_packet_length_mean__sum",
+    "bwd_packet_length_std__sum",
+    "flow_bytes_s__sum",
+    "flow_packets_s__sum",
+    "flow_iat_mean__mean",
+    "flow_iat_std__mean",
+    "flow_iat_max__mean",
+    "flow_iat_min__mean",
+    "fwd_iat_total__sum",
+    "fwd_iat_mean__mean",
+    "fwd_iat_std__mean",
+    "fwd_iat_max__mean",
+    "fwd_iat_min__mean",
+    "bwd_iat_total__sum",
+    "bwd_iat_mean__mean",
+    "bwd_iat_std__mean",
+    "bwd_iat_max__mean",
+    "bwd_iat_min__mean",
+    "fwd_psh_flags__mean",
+    "bwd_psh_flags__mean",
+    "fwd_urg_flags__mean",
+    "bwd_urg_flags__mean",
+    "fwd_header_length__mean",
+    "bwd_header_length__mean",
+    "fwd_packets_s__sum",
+    "bwd_packets_s__sum",
+    "packet_length_min__sum",
+    "packet_length_max__sum",
+    "packet_length_mean__sum",
+    "packet_length_std__sum",
+    "packet_length_variance__sum",
+    "fin_flag_count__sum",
+    "syn_flag_count__sum",
+    "rst_flag_count__sum",
+    "psh_flag_count__sum",
+    "ack_flag_count__sum",
+    "urg_flag_count__sum",
+    "cwr_flag_count__sum",
+    "ece_flag_count__sum",
+    "down_up_ratio__mean",
+    "average_packet_size__sum",
+    "fwd_segment_size_avg__mean",
+    "bwd_segment_size_avg__mean",
+    "fwd_bytes_bulk_avg__sum",
+    "fwd_packet_bulk_avg__sum",
+    "fwd_bulk_rate_avg__mean",
+    "bwd_bytes_bulk_avg__sum",
+    "bwd_packet_bulk_avg__sum",
+    "bwd_bulk_rate_avg__mean",
+    "subflow_fwd_packets__sum",
+    "subflow_fwd_bytes__sum",
+    "subflow_bwd_packets__sum",
+    "subflow_bwd_bytes__sum",
+    "fwd_init_win_bytes__sum",
+    "bwd_init_win_bytes__sum",
+    "fwd_act_data_pkts__sum",
+    "fwd_seg_size_min__mean",
+    "active_mean__mean",
+    "active_std__mean",
+    "active_max__mean",
+    "active_min__mean",
+    "idle_mean__mean",
+    "idle_std__mean",
+    "idle_max__mean",
+    "idle_min__mean",
+    "segment_count"
+  ]
+}

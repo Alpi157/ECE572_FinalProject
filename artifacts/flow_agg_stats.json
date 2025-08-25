@@ -1,0 +1,16 @@
+{
+  "flows_input_rows": 188629,
+  "flows_agg_rows": 127712,
+  "unique_flowkeys_raw": 127685,
+  "unique_flowids_agg": 127690,
+  "segments_per_flow_avg": 1.4769872838887497,
+  "segments_per_flow_p95": 2.0,
+  "label_counts": {
+    "Benign": 122950,
+    "DDoS-HTTP_Flood": 2904,
+    "Cross-Site Scripting (XSS)": 816,
+    "DoS-HTTP_Flood": 583,
+    "DNS Spoofing": 345,
+    "Brute Force": 114
+  }
+}

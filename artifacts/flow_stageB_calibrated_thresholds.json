@@ -1,0 +1,18 @@
+{
+  "classes": [
+    "Benign",
+    "Brute Force",
+    "Cross-Site Scripting (XSS)",
+    "DNS Spoofing",
+    "DDoS-HTTP_Flood",
+    "DoS-HTTP_Flood"
+  ],
+  "thresholds": {
+    "Benign": 0.550000011920929,
+    "Brute Force": 0.4000000059604645,
+    "Cross-Site Scripting (XSS)": 0.5,
+    "DNS Spoofing": 0.3499999940395355,
+    "DDoS-HTTP_Flood": 0.44999998807907104,
+    "DoS-HTTP_Flood": 0.25
+  }
+}
